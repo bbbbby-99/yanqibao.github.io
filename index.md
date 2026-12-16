@@ -31,6 +31,9 @@ Specifically, my recent research focuses on:
 
 # 🔥 News
 
+- *2026.12*: 🎉🎉  Two of our papers, [**AVATAR**](https://arxiv.org/abs/2612.20857) and [**DIFF-AE**](https://arxiv.org/abs/2612.20848), have been accepted to **AAAI 2027**! [**[AVATAR Project]**](https://xxkkxxx.github.io/AVATAR-Project/) [**[DIFF-AE Project]**](https://xxkkxxx.github.io/DIFF-AE-Project-Page/) Congratulations to **Xikang Guan**!
+
+
 - *2026.10*: 🎉🎉 I am honored to receive the **NeurIPS 2026 Top Reviewer Award**!
 - *2026.10*: 🎉🎉 Our new work [**PhysForge: Material-Controllable 3D Reconstruction with Separable Components**](https://arxiv.org/pdf/2610.13681v1) is released! [**[Project]**](https://masterwanna.github.io/PhysForge.html)
 - *2026.06*: 🎉🎉 **IPRM** was accepted to [ECCV 2026](https://eccv.ecva.net/).
@@ -59,7 +62,54 @@ Specifically, my recent research focuses on:
 
 # 📝 Publications
 
+## 🔹 Robotics, World Models and Embodied AI
+
+- Xikang Guan, **Yanqi Bao**†‡, Peiyang Wang, Zhengqing Chen, Jing Huo.  
+[AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement](https://arxiv.org/abs/2612.20857).  
+*In: AAAI 2027.*  
+[**[Paper]**](https://arxiv.org/pdf/2612.20857) [**[Project]**](https://xxkkxxx.github.io/AVATAR-Project/)
+
+- Jinpeng Xue, **Yanqi Bao**†‡, Jing Huo, Zhengqing Chen, Kai Chen, Jieqi Shi, Yang Gao.  
+[PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation](https://arxiv.org/abs/2612.10313).  
+*In: arXiv:2612.10313, 2026.*  
+[**[Paper]**](https://arxiv.org/pdf/2612.10313)
+
+- Yu Liu, Jialiang Zhang, Haitao Lin, Ziyi Cai, **Yanqi Bao**, Zhitong Huang, He Zhang, Shuo Wang, Zipei Fan, Jingbo Zhang.  
+[SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice](https://arxiv.org/abs/2611.35609).  
+*In: arXiv:2611.35609, 2026.*  
+[**[Paper]**](https://arxiv.org/pdf/2611.35609) [**[Project]**](https://rainyrobo.github.io/SeGo-WAM/)
+
+## 🔹 Generative Models and Video Editing
+
+- Xikang Guan, Zheng Gu, Jing Huo, **Yanqi Bao**‡, Gege Yuan.  
+[DIFF-AE: Filling the Detail Gap in Visual Tokenizers with Diffusion Decoding](https://arxiv.org/abs/2612.20848).  
+*In: AAAI 2027.*  
+[**[Paper]**](https://arxiv.org/pdf/2612.20848) [**[Project]**](https://xxkkxxx.github.io/DIFF-AE-Project-Page/)
+
+- Yijing Cui, Conglang Zhang, Zihao Yang, Zhanpeng Ouyang, Zhiyu Shen, Kaicheng Zhang, **Yanqi Bao**, Weiqiang Ren, Qian Zhang, Zhen Dong, Zhengqing Chen, Bin Wang.  
+[Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation](https://arxiv.org/abs/2612.10879).  
+*In: arXiv:2612.10879, 2026.*  
+[**[Paper]**](https://arxiv.org/pdf/2612.10879)
+
+- Xikang Guan, Shaocong Yang, **Yanqi Bao**, Can Wang, Zheng Gu, Zhengqing Chen, Kai Chen, Jing Huo, Yang Gao.  
+[Agentic Physics-Grounded Video Generation via Memory-Augmented In-Context Reasoning](https://arxiv.org/abs/2610.23677).  
+*In: arXiv:2610.23677, 2026.*  
+[**[Paper]**](https://arxiv.org/pdf/2610.23677)
+
+- Lianghan Zhu†, **Yanqi Bao**†‡, Jing Huo, Jing Wu, Yu-Kun Lai, Wenbin Li, Yang Gao.  
+[Zero-Shot Video Editing through Adaptive Sliding Score Distillation](https://arxiv.org/pdf/2406.04888).  
+*In: arXiv:2406.04888, 2024.*  
+[**[Project]**](https://nips24videoedit.github.io/zeroshot_videoedit/)  
+*† Equal contribution. ‡ Project leader.*
+
 ## 🔹 3D Vision and Reconstruction
+
+### Geometric Foundation Models
+
+- Jinfeng Liu, Runsong Zhu, Wei Yin, Xiaoyang Guo, **Yanqi Bao**, Weiqiang Ren, Qian Zhang, Zhengqing Chen, Dan Xu.  
+[Entity3R: An End-to-End Entity-Aware Geometric Foundation Model](https://arxiv.org/abs/2611.35909).  
+*In: arXiv:2611.35909, 2026.*  
+[**[Paper]**](https://arxiv.org/pdf/2611.35909) [**[Project]**](https://liujf1226.github.io/Entity3R)
 
 ### Physics-Aware 3D Reconstruction
 
@@ -104,14 +154,12 @@ Specifically, my recent research focuses on:
 [**[Code]**](https://github.com/bbbbby-99/WaH-NeRF)
 
 
-## 🔹 Generative Models and Video Editing
+## 🔹 LLM Agents and Reasoning
 
-- Lianghan Zhu†, **Yanqi Bao**†‡, Jing Huo, Jing Wu, Yu-Kun Lai, Wenbin Li, Yang Gao.  
-[Zero-Shot Video Editing through Adaptive Sliding Score Distillation](https://arxiv.org/pdf/2406.04888).  
-*In: arXiv:2406.04888, 2024.*  
-[**[Project]**](https://nips24videoedit.github.io/zeroshot_videoedit/)  
-*† Equal contribution. ‡ Project leader.*
-
+- Tongxi Wu, Kai Chen, Yukun Wang, Xinfeng Li, **Yanqi Bao**‡, Yang Gao.  
+[When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088).  
+*In: arXiv:2611.39088, 2026.*  
+[**[Paper]**](https://arxiv.org/pdf/2611.39088)
 
 ## 🔹 Few-Shot Semantic Segmentation
 
