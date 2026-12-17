@@ -31,7 +31,7 @@ Specifically, my recent research focuses on:
 
 # 🔥 News
 
-- *2026.12*: 🎉🎉  Two of our papers, [**AVATAR**](https://arxiv.org/abs/2612.20857) and [**DIFF-AE**](https://arxiv.org/abs/2612.20848), have been accepted to **AAAI 2027**! [**[AVATAR Project]**](https://xxkkxxx.github.io/AVATAR-Project/) [**[DIFF-AE Project]**](https://xxkkxxx.github.io/DIFF-AE-Project-Page/) Congratulations to **Xikang Guan**!
+- *2026.12*: 🎉🎉  Two of our papers, [**AVATAR**](https://arxiv.org/abs/2612.20857) and [**DIFF-AE**](https://arxiv.org/abs/2612.20848), have been accepted to **AAAI 2027**! [**[AVATAR Project]**](https://xxkkxxx.github.io/AVATAR-Project/) [**[DIFF-AE Project]**](https://xxkkxxx.github.io/DIFF-AE-Project-Page/) Congratulations to **Xikang**!
 
 
 - *2026.10*: 🎉🎉 I am honored to receive the **NeurIPS 2026 Top Reviewer Award**!
