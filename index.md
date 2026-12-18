@@ -31,7 +31,8 @@ Specifically, my recent research focuses on:
 
 # 🔥 News
 
-- *2026.12*: 🎉🎉  Two of our papers, [**AVATAR**](https://arxiv.org/abs/2612.20857) and [**DIFF-AE**](https://arxiv.org/abs/2612.20848), have been accepted to **AAAI 2027**! [**[AVATAR Project]**](https://xxkkxxx.github.io/AVATAR-Project/) [**[DIFF-AE Project]**](https://xxkkxxx.github.io/DIFF-AE-Project-Page/) Congratulations to **Xikang**!
+- *2026.12*: 🎉🎉 Our papers [**PhysForge**](https://arxiv.org/abs/2610.13681) and [**Entity3R**](https://arxiv.org/abs/2611.35909) have been accepted to **ICLR 2027**! [**[PhysForge Project]**](https://masterwanna.github.io/PhysForge.html) [**[Entity3R Project]**](https://liujf1226.github.io/Entity3R)
+- *2026.12*: 🎉🎉 Two of our papers, [**AVATAR**](https://arxiv.org/abs/2612.20857) and [**DIFF-AE**](https://arxiv.org/abs/2612.20848), have been accepted to **AAAI 2027**! [**[AVATAR Project]**](https://xxkkxxx.github.io/AVATAR-Project/) [**[DIFF-AE Project]**](https://xxkkxxx.github.io/DIFF-AE-Project-Page/) Congratulations to **Xikang**!
 
 
 - *2026.10*: 🎉🎉 I am honored to receive the **NeurIPS 2026 Top Reviewer Award**!
@@ -108,14 +109,14 @@ Specifically, my recent research focuses on:
 
 - Jinfeng Liu, Runsong Zhu, Wei Yin, Xiaoyang Guo, **Yanqi Bao**, Weiqiang Ren, Qian Zhang, Zhengqing Chen, Dan Xu.  
 [Entity3R: An End-to-End Entity-Aware Geometric Foundation Model](https://arxiv.org/abs/2611.35909).  
-*In: arXiv:2611.35909, 2026.*  
+*In: ICLR 2027.*  
 [**[Paper]**](https://arxiv.org/pdf/2611.35909) [**[Project]**](https://liujf1226.github.io/Entity3R)
 
 ### Physics-Aware 3D Reconstruction
 
 - Yuchen Wang†, **Yanqi Bao**†‡, Zheng Gu, Zhengqing Chen, Jieqi Shi, Jing Huo.  
 [PhysForge: Material-Controllable 3D Reconstruction with Separable Components](https://arxiv.org/pdf/2610.13681v1).  
-*In: arXiv:2610.13681, 2026.*  
+*In: ICLR 2027.*  
 [**[Paper]**](https://arxiv.org/abs/2610.13681) [**[Project]**](https://masterwanna.github.io/PhysForge.html)  
 *† Equal contribution. ‡ Project leader.*
 
