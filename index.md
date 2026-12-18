@@ -31,7 +31,7 @@ Specifically, my recent research focuses on:
 
 # 🔥 News
 
-- *2026.12*: 🎉🎉 Our papers [**PhysForge**](https://arxiv.org/abs/2610.13681) and [**Entity3R**](https://arxiv.org/abs/2611.35909) have been accepted to **ICLR 2027**! [**[PhysForge Project]**](https://masterwanna.github.io/PhysForge.html) [**[Entity3R Project]**](https://liujf1226.github.io/Entity3R)
+- *2026.12*: 🎉🎉 Our papers [**PhysForge**](https://arxiv.org/abs/2610.13681) and [**Entity3R**](https://arxiv.org/abs/2611.35909) have been accepted to **ICLR 2027**! [**[PhysForge Project]**](https://masterwanna.github.io/PhysForge.html) [**[Entity3R Project]**](https://liujf1226.github.io/Entity3R) Congratulations to **Yuchen and Jinfeng**!
 - *2026.12*: 🎉🎉 Two of our papers, [**AVATAR**](https://arxiv.org/abs/2612.20857) and [**DIFF-AE**](https://arxiv.org/abs/2612.20848), have been accepted to **AAAI 2027**! [**[AVATAR Project]**](https://xxkkxxx.github.io/AVATAR-Project/) [**[DIFF-AE Project]**](https://xxkkxxx.github.io/DIFF-AE-Project-Page/) Congratulations to **Xikang**!
 
 
